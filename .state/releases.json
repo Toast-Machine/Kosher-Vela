@@ -608,6 +608,18 @@
       "source_sha": "f79f24a98c40c25c5c5b6bdf1679e1102222431c",
       "build_fingerprint": "645a9a231127c36fde3141d6e868aecc0c5f0897a4c656a7fbcc7c2f7270b38b",
       "metadata_fingerprint": "7e6839c997a621a149d5812c19b58616ae7d18d154d3e117df1dbd033c8abd1b"
+    },
+    "467529535": {
+      "tag": "canary",
+      "source_sha": "08992678abe4c432dd72026db9bd1792917687bc",
+      "build_fingerprint": "f607f5982f1489e04dddac09c97b935a9460f3ed80b3a0fa34992896d2c70743",
+      "metadata_fingerprint": "8b9c3e40c1f8fffb6edd083c41d4d62ea9b4209188bab8cdfc6eb54261d70a07"
+    },
+    "466177814": {
+      "tag": "v0.5.3040",
+      "source_sha": "595a92a4df9d761652251ae5d4968eef79d53025",
+      "build_fingerprint": "f6e5611e93f86cc3b417dd55a2db0e929f614ab030aebfd14840e7d128d2bd0e",
+      "metadata_fingerprint": "13797c8e41245e4991797928ce8275fc20157edd30d13d15595c7471645dc351"
     }
   },
   "failed": {}
