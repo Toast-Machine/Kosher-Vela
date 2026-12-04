@@ -626,6 +626,18 @@
       "source_sha": "b3d24df30047dddf4eae179ee3a938b9a6be7f0c",
       "build_fingerprint": "88a96ab0aa7fed7b97e0fc78998b15a6ffdbd76875c30ae7802f2c4b2f02f67a",
       "metadata_fingerprint": "b2b80cc4745a0358fbd84ab343fded48985af17c94fdc9df10b9421779e22d07"
+    },
+    "469023719": {
+      "tag": "v0.5.3144",
+      "source_sha": "64f29bcb8f6773a88c864d1ed6efc7827c5d02e2",
+      "build_fingerprint": "96f448930ebc14308509be7a48b6059f36566a3a965e91447179859e1b422564",
+      "metadata_fingerprint": "eab1a0bd8cb740be4dab3d3c00a234439dd98b71573dc0dd773ae1d786765a8e"
+    },
+    "468867874": {
+      "tag": "canary",
+      "source_sha": "283f74caeab68db09fd8ce08432c4beab73d832c",
+      "build_fingerprint": "2055853bda1f2668d8b83c389841c429737404bc8cb84dde1f2a9f1532701b13",
+      "metadata_fingerprint": "0cd88a8af059767d99e19101776bd81f2ebbd86d0ae3b2f15a409e114338a1e7"
     }
   },
   "failed": {}
