@@ -638,6 +638,12 @@
       "source_sha": "283f74caeab68db09fd8ce08432c4beab73d832c",
       "build_fingerprint": "2055853bda1f2668d8b83c389841c429737404bc8cb84dde1f2a9f1532701b13",
       "metadata_fingerprint": "0cd88a8af059767d99e19101776bd81f2ebbd86d0ae3b2f15a409e114338a1e7"
+    },
+    "469691996": {
+      "tag": "canary",
+      "source_sha": "ceec9b4389b0058a388250cc5bd1dfa45a681f13",
+      "build_fingerprint": "4532711f4df19a8ef6dad0686831c11895a84f3b0fa21b4871ad3f0846138c08",
+      "metadata_fingerprint": "28b09119f9f158d9d6f5c922a70f650a5c02cb6b45dd00a0e56ca6a30f820578"
     }
   },
   "failed": {}
