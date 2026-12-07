@@ -20,7 +20,11 @@ BUTTONS = {
     "Surface", "Card", "ElevatedCard", "OutlinedCard", "Checkbox", "Switch", "IconToggleButton",
     "FilledIconToggleButton", "FilledTonalIconToggleButton", "OutlinedIconToggleButton",
 }
-MODIFIERS = {"clickable", "combinedClickable", "selectable", "toggleable", "dpadClickable"}
+MODIFIERS = {"clickable", "combinedClickable", "selectable", "toggleable", "dpadClickable", "copyOnLongPress"}
+# Vela-owned modifier adapters: instrumented at their callers, excluded inside their own body.
+COPY_ADAPTER = "app.vela.ui.place.copyOnLongPress"
+ADAPTERS = {"app.vela.ui.dpadClickable": "DpadFocus.kt", COPY_ADAPTER: "PlaceSheet.kt"}
+COPY_SIGNATURE = b"private fun Modifier.copyOnLongPress(text: String, copied: Int, onClick: (() -> Unit)? = null): Modifier"
 TOGGLES = {"Checkbox", "Switch", "IconToggleButton", "FilledIconToggleButton", "FilledTonalIconToggleButton", "OutlinedIconToggleButton"}
 WINDOWS = {"Dialog", "Popup", "ModalBottomSheet", "DropdownMenu", "BasicAlertDialog", "AlertDialog"}
 PRESENTATION = {"Text", "Icon", "BasicTextField", "TextField", "OutlinedTextField"}
@@ -139,7 +143,7 @@ def edits_for_file(file, composables=None):
             if name in {"pointerInput", "detectTapGestures", "detectDragGestures"}:
                 record("excluded", call, "Gesture-only input; outside button/click scope")
             continue
-        if symbol and not symbol.startswith("androidx.compose.") and symbol != "app.vela.ui.dpadClickable":
+        if symbol and not symbol.startswith("androidx.compose.") and symbol not in ADAPTERS:
             continue
         is_modifier = name in MODIFIERS
         if name in {"Surface", "Card", "ElevatedCard", "OutlinedCard"} and not argument(call, "onClick"):
@@ -150,17 +154,24 @@ def edits_for_file(file, composables=None):
         if symbol is None or name in UNSUPPORTED:
             record("unsupported", call, "Unresolved import or unsupported toggle state; adapter review required")
             continue
+        if symbol == COPY_ADAPTER and source.count(COPY_SIGNATURE) != 1:
+            record("unsupported", call, "Copy-on-long-press adapter changed; adapter review required")
+            continue
         function = functions.get(tuple(call["function"] or []))
-        if function and function["name"] == "dpadClickable" and path.name == "DpadFocus.kt":
-            record("excluded", call, "Instrumented at dpadClickable caller, not again inside its adapter")
+        if function and ADAPTERS.get(file["package"] + "." + function["name"]) == path.name:
+            record("excluded", call, f"Instrumented at {function['name']} caller, not again inside its adapter")
             continue
         toggle = name in TOGGLES or name == "toggleable"
         selected = argument(call, "value" if name == "toggleable" else "checked" if toggle else "selected", 0 if toggle or name in {"RadioButton", "FilterChip", "InputChip", "selectable"} else None)
         handler = argument(call, "onCheckedChange" if name in TOGGLES else "onValueChange" if name == "toggleable" else "onClick",
-                           1 if name in TOGGLES | {"RadioButton", "FilterChip", "InputChip", "DropdownMenuItem"} else 0 if name in BUTTONS else None)
+                           1 if name in TOGGLES | {"RadioButton", "FilterChip", "InputChip", "DropdownMenuItem"} else 0 if name in BUTTONS
+                           else 2 if symbol == COPY_ADAPTER else None)
         trailing_handler = handler is None and is_modifier and bool(call["lambdas"])
         if trailing_handler:
             handler = call["lambdas"][-1]["span"]
+        if handler is None and symbol == COPY_ADAPTER:
+            record("excluded", call, "Copy-only row; its long press stays native")
+            continue
         if handler is None or text(source, handler) == "null":
             record("excluded" if handler else "unsupported", call, "No activation callback" if handler else "Cannot resolve activation callback")
             continue

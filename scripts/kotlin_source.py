@@ -4,11 +4,27 @@ import os
 import shutil
 import subprocess
 import tempfile
+import time
+import urllib.error
 import urllib.request
 from pathlib import Path
 
 
 INTEGRATION = Path(__file__).resolve().parents[1] / "integration/yapchik"
+
+
+def download(url, target, attempts=5):
+    # Maven Central rate-limits shared CI runners; back off on 429 and server errors.
+    for attempt in range(attempts):
+        try:
+            with urllib.request.urlopen(url, timeout=120) as response, target.open("wb") as output:
+                shutil.copyfileobj(response, output)
+            return
+        except urllib.error.HTTPError as error:
+            if error.code != 429 and error.code < 500 or attempt == attempts - 1:
+                raise
+            delay = error.headers.get("Retry-After", "")
+            time.sleep(min(int(delay), 120) if delay.isdigit() else 10 * 2 ** attempt)
 
 
 def parser_classpath():
@@ -20,8 +36,7 @@ def parser_classpath():
         if not target.exists():
             partial = target.with_suffix(".part")
             try:
-                with urllib.request.urlopen(artifact["url"], timeout=120) as response, partial.open("wb") as output:
-                    shutil.copyfileobj(response, output)
+                download(artifact["url"], partial)
                 if hashlib.sha256(partial.read_bytes()).hexdigest() != artifact["sha256"]:
                     raise RuntimeError("Kotlin parser digest mismatch: " + artifact["name"])
                 partial.replace(target)

@@ -451,6 +451,46 @@ import androidx.compose.runtime.Composable
         self.assertIn('.bind({ callback() })', source)
         self.assertIn('.modifier)', source)
 
+    COPY_ROWS = '''package app.vela.ui.place
+import androidx.compose.foundation.combinedClickable
+import androidx.compose.foundation.layout.Row
+import androidx.compose.material3.Text
+import androidx.compose.runtime.Composable
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.composed
+@Composable fun Rows(phone: String, address: String, callback: () -> Unit) {
+    Row(Modifier.copyOnLongPress(phone, 1) { callback() }) { Text(phone) }
+    Row(Modifier.copyOnLongPress(address, 2)) { Text(address) }
+}
+private fun Modifier.copyOnLongPress(text: String, copied: Int, onClick: (() -> Unit)? = null): Modifier = composed {
+    val tap: () -> Unit = onClick ?: {}
+    this.combinedClickable(onClick = tap, onLongClick = {})
+}
+'''
+
+    def test_copy_on_long_press_rows_are_instrumented_at_their_callers(self):
+        path = Path(self.directory.name) / "copy" / "PlaceSheet.kt"
+        path.parent.mkdir(exist_ok=True)
+        path.write_text(self.COPY_ROWS, encoding="utf-8")
+        result, report = edits_for_file(parse([path])[0])
+        source = result.decode("utf-8")
+        self.assertEqual([], report["unsupported"])
+        self.assertEqual(1, len(report["instrumented"]))
+        self.assertIn('.copyOnLongPress(phone, 1, onClick = yapchikAction', source)
+        self.assertIn('.bind({ callback() })', source)
+        self.assertEqual(1, source.count('YapchikAction('))
+        self.assertIn('Modifier.copyOnLongPress(address, 2))', source)
+        self.assertIn('this.combinedClickable(onClick = tap, onLongClick = {})', source)
+        self.assertEqual(2, len(report["excluded"]))
+
+    def test_changed_copy_on_long_press_adapter_fails_closed(self):
+        path = Path(self.directory.name) / "copy-changed" / "PlaceSheet.kt"
+        path.parent.mkdir(exist_ok=True)
+        path.write_text(self.COPY_ROWS.replace("onClick: (() -> Unit)? = null", "onTap: (() -> Unit)? = null")
+                        .replace("onClick ?: {}", "onTap ?: {}"), encoding="utf-8")
+        _, report = edits_for_file(parse([path])[0])
+        self.assertTrue(report["unsupported"])
+
     def test_repeated_item_supplies_data_identity_and_keeps_lazy_key(self):
         source, report = self.transformed("repeated")
         self.assertIn('key = { it.id }', source)
