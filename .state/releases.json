@@ -696,7 +696,7 @@
       "build_fingerprint": "545bee52d1cac09b6cb7b7e7cef9077b5fd229d1d75bfa795da5f359bd513245",
       "metadata_fingerprint": "cfb61c4310c7e6e0a62e053ae549f3dfa9d7f80772af90240ff6b3f32b3b5e6d",
       "kind": "build",
-      "retry_at": "2026-12-07T06:35:20.487155+00:00"
+      "retry_at": "2026-12-07T14:52:38.181949+00:00"
     },
     "471100925": {
       "id": "471100925",
@@ -747,58 +747,58 @@
       "build_fingerprint": "87e25a50fa9d281d827bd925f3f68fdf823b501e0593636c903543dc9b5e5be3",
       "metadata_fingerprint": "ecd39942d67433f49943fd979e93f06cac172549cd4c44bb824747a427bf4557",
       "kind": "build",
-      "retry_at": "2026-12-07T00:35:22.566039+00:00"
+      "retry_at": "2026-12-07T14:52:51.616797+00:00"
     },
-    "471664839": {
-      "id": "471664839",
+    "472000568": {
+      "id": "472000568",
       "tag": "canary",
-      "name": "Vela 0.5.3202-canary",
-      "sha": "05d73f7b48721da7e9308c35bf4979c088b87530",
+      "name": "Vela 0.5.3214-canary",
+      "sha": "c5e12e6e4c72bf9577f704263472e2fb7be72f0a",
       "prerelease": true,
-      "created_at": "2026-12-07T00:19:32Z",
-      "published_at": "2026-12-07T00:32:45Z",
-      "updated_at": "2026-12-07T00:32:45Z",
+      "created_at": "2026-12-07T08:19:36Z",
+      "published_at": "2026-12-07T08:33:08Z",
+      "updated_at": "2026-12-07T08:33:08Z",
       "assets": [
         {
-          "id": "RA_kwDOS7JZe84yQid5",
-          "name": "vela-maps-canary-armv7.apk",
-          "size": 27367817,
-          "updatedAt": "2026-12-07T00:32:41Z",
-          "downloadUrl": "https://github.com/PimpinPumpkin/Vela/releases/download/canary/vela-maps-canary-armv7.apk"
-        },
-        {
-          "id": "RA_kwDOS7JZe84yQid6",
-          "name": "vela-maps-canary-all.apk",
-          "size": 118248333,
-          "updatedAt": "2026-12-07T00:32:44Z",
-          "downloadUrl": "https://github.com/PimpinPumpkin/Vela/releases/download/canary/vela-maps-canary-all.apk"
-        },
-        {
-          "id": "RA_kwDOS7JZe84yQid8",
-          "name": "vela-maps-canary-x86_64.apk",
-          "size": 34557525,
-          "updatedAt": "2026-12-07T00:32:41Z",
-          "downloadUrl": "https://github.com/PimpinPumpkin/Vela/releases/download/canary/vela-maps-canary-x86_64.apk"
-        },
-        {
-          "id": "RA_kwDOS7JZe84yQid9",
+          "id": "RA_kwDOS7JZe84yV-u2",
           "name": "vela-maps-canary-arm64.apk",
-          "size": 68727159,
-          "updatedAt": "2026-12-07T00:32:42Z",
+          "size": 68777815,
+          "updatedAt": "2026-12-07T08:33:05Z",
           "downloadUrl": "https://github.com/PimpinPumpkin/Vela/releases/download/canary/vela-maps-canary-arm64.apk"
         },
         {
-          "id": "RA_kwDOS7JZe84yQid-",
+          "id": "RA_kwDOS7JZe84yV-u3",
           "name": "vela-maps-canary-x86.apk",
-          "size": 33132393,
-          "updatedAt": "2026-12-07T00:32:41Z",
+          "size": 33183049,
+          "updatedAt": "2026-12-07T08:33:04Z",
           "downloadUrl": "https://github.com/PimpinPumpkin/Vela/releases/download/canary/vela-maps-canary-x86.apk"
+        },
+        {
+          "id": "RA_kwDOS7JZe84yV-u4",
+          "name": "vela-maps-canary-all.apk",
+          "size": 118298989,
+          "updatedAt": "2026-12-07T08:33:07Z",
+          "downloadUrl": "https://github.com/PimpinPumpkin/Vela/releases/download/canary/vela-maps-canary-all.apk"
+        },
+        {
+          "id": "RA_kwDOS7JZe84yV-vA",
+          "name": "vela-maps-canary-armv7.apk",
+          "size": 27418473,
+          "updatedAt": "2026-12-07T08:33:05Z",
+          "downloadUrl": "https://github.com/PimpinPumpkin/Vela/releases/download/canary/vela-maps-canary-armv7.apk"
+        },
+        {
+          "id": "RA_kwDOS7JZe84yV-vD",
+          "name": "vela-maps-canary-x86_64.apk",
+          "size": 34608181,
+          "updatedAt": "2026-12-07T08:33:04Z",
+          "downloadUrl": "https://github.com/PimpinPumpkin/Vela/releases/download/canary/vela-maps-canary-x86_64.apk"
         }
       ],
-      "build_fingerprint": "70cb9d0670e226ec70b2903fceeab2855b46a053cb46ee0f9ea7749e3a7fd54f",
-      "metadata_fingerprint": "42a354ba7e91d3d524c2644f58e132ec160865d01dec476f2fb385110d5d51ee",
+      "build_fingerprint": "824b17e45ad0bea27c86c9dca3abd06dccc09dd8fc654c7b73223c54c966c702",
+      "metadata_fingerprint": "e1882e200c3aeac5b490e28e6e5662bcdf938e956bcc181ab342387aea24dc3c",
       "kind": "build",
-      "retry_at": "2026-12-07T06:35:25.673931+00:00"
+      "retry_at": "2026-12-07T14:53:32.711676+00:00"
     }
   }
 }
