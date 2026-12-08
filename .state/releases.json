@@ -708,58 +708,58 @@
       "build_fingerprint": "222763e46d98c767a5b2cf6afb89120008bedcfc315316dc17f849aee4b27dc2",
       "metadata_fingerprint": "bc5fb1fad441e1af566ee2a6bc0df7e5278f8e5cdbc64ec973289b721cb103cb",
       "kind": "build",
-      "retry_at": "2026-12-08T02:09:22.852264+00:00"
+      "retry_at": "2026-12-08T13:41:28.105745+00:00"
     },
-    "472771982": {
-      "id": "472771982",
+    "473296677": {
+      "id": "473296677",
       "tag": "canary",
-      "name": "Vela 0.5.3234-canary",
-      "sha": "35a1704ea43dde84ae3cfa37ca67fed0bfaf5a64",
+      "name": "Vela 0.5.3238-canary",
+      "sha": "ae664684d1205ff6a279a4ef3e60c10d3a30277f",
       "prerelease": true,
-      "created_at": "2026-12-07T18:48:12Z",
-      "published_at": "2026-12-07T19:06:28Z",
-      "updated_at": "2026-12-07T19:06:28Z",
+      "created_at": "2026-12-08T05:41:13Z",
+      "published_at": "2026-12-08T05:56:20Z",
+      "updated_at": "2026-12-08T05:56:20Z",
       "assets": [
         {
-          "id": "RA_kwDOS7JZe84yfBd_",
-          "name": "vela-maps-canary-x86.apk",
-          "size": 33233613,
-          "updatedAt": "2026-12-07T19:06:25Z",
-          "downloadUrl": "https://github.com/PimpinPumpkin/Vela/releases/download/canary/vela-maps-canary-x86.apk"
-        },
-        {
-          "id": "RA_kwDOS7JZe84yfBeB",
-          "name": "vela-maps-canary-all.apk",
-          "size": 118349553,
-          "updatedAt": "2026-12-07T19:06:26Z",
-          "downloadUrl": "https://github.com/PimpinPumpkin/Vela/releases/download/canary/vela-maps-canary-all.apk"
-        },
-        {
-          "id": "RA_kwDOS7JZe84yfBeD",
-          "name": "vela-maps-canary-arm64.apk",
-          "size": 68828375,
-          "updatedAt": "2026-12-07T19:06:25Z",
-          "downloadUrl": "https://github.com/PimpinPumpkin/Vela/releases/download/canary/vela-maps-canary-arm64.apk"
-        },
-        {
-          "id": "RA_kwDOS7JZe84yfBeH",
+          "id": "RA_kwDOS7JZe84ympds",
           "name": "vela-maps-canary-x86_64.apk",
-          "size": 34658741,
-          "updatedAt": "2026-12-07T19:06:24Z",
+          "size": 34698885,
+          "updatedAt": "2026-12-08T05:56:16Z",
           "downloadUrl": "https://github.com/PimpinPumpkin/Vela/releases/download/canary/vela-maps-canary-x86_64.apk"
         },
         {
-          "id": "RA_kwDOS7JZe84yfBeN",
+          "id": "RA_kwDOS7JZe84ympdt",
+          "name": "vela-maps-canary-arm64.apk",
+          "size": 68868519,
+          "updatedAt": "2026-12-08T05:56:18Z",
+          "downloadUrl": "https://github.com/PimpinPumpkin/Vela/releases/download/canary/vela-maps-canary-arm64.apk"
+        },
+        {
+          "id": "RA_kwDOS7JZe84ympdu",
+          "name": "vela-maps-canary-x86.apk",
+          "size": 33273757,
+          "updatedAt": "2026-12-08T05:56:17Z",
+          "downloadUrl": "https://github.com/PimpinPumpkin/Vela/releases/download/canary/vela-maps-canary-x86.apk"
+        },
+        {
+          "id": "RA_kwDOS7JZe84ympdv",
           "name": "vela-maps-canary-armv7.apk",
-          "size": 27469033,
-          "updatedAt": "2026-12-07T19:06:23Z",
+          "size": 27509185,
+          "updatedAt": "2026-12-08T05:56:16Z",
           "downloadUrl": "https://github.com/PimpinPumpkin/Vela/releases/download/canary/vela-maps-canary-armv7.apk"
+        },
+        {
+          "id": "RA_kwDOS7JZe84ympdw",
+          "name": "vela-maps-canary-all.apk",
+          "size": 118389697,
+          "updatedAt": "2026-12-08T05:56:19Z",
+          "downloadUrl": "https://github.com/PimpinPumpkin/Vela/releases/download/canary/vela-maps-canary-all.apk"
         }
       ],
-      "build_fingerprint": "ce9fef6776ffe3f20eab0102fde1239f0f17c3147f47ef0f0857e09b06c444ea",
-      "metadata_fingerprint": "404edeac34dd9d9ebc30bafcb48d4373ed971cf4b0fc0fed2cfbe1f7fe757650",
+      "build_fingerprint": "2f299cfba465523932a3646c7a885d95f99c7280d67fdb3179870ef48ef2405f",
+      "metadata_fingerprint": "14cc5c50d4a0fc388d003ca4a26828d07fddadc80f8c175e9d17959da56fbbc8",
       "kind": "build",
-      "retry_at": "2026-12-08T02:11:32.798337+00:00"
+      "retry_at": "2026-12-08T13:42:34.204719+00:00"
     }
   }
 }
