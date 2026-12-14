@@ -708,7 +708,7 @@
       "build_fingerprint": "222763e46d98c767a5b2cf6afb89120008bedcfc315316dc17f849aee4b27dc2",
       "metadata_fingerprint": "bc5fb1fad441e1af566ee2a6bc0df7e5278f8e5cdbc64ec973289b721cb103cb",
       "kind": "build",
-      "retry_at": "2026-12-13T16:07:00.118954+00:00"
+      "retry_at": "2026-12-14T07:48:29.413176+00:00"
     },
     "473585598": {
       "id": "473585598",
@@ -759,7 +759,7 @@
       "build_fingerprint": "1099330ea65539a0833bff311a90928b3faaaf109129b7fc610db3f93b18b094",
       "metadata_fingerprint": "adf37e2426eceaf8578e628987ee60010f8d8e73417eea8a1e9767a0fbe5158c",
       "kind": "build",
-      "retry_at": "2026-12-13T16:07:28.821482+00:00"
+      "retry_at": "2026-12-14T07:48:41.048722+00:00"
     },
     "475032473": {
       "id": "475032473",
@@ -810,7 +810,7 @@
       "build_fingerprint": "54211ff662096657712bfcc59275e3f10cab9c74adbddea58ae553a16fa2ab2d",
       "metadata_fingerprint": "d6754e3eb4e19d40e3ac0d5d0ffe21ffc9156ec44b965f060ac53ad5514c6b41",
       "kind": "build",
-      "retry_at": "2026-12-13T16:09:42.274552+00:00"
+      "retry_at": "2026-12-14T07:51:08.467636+00:00"
     },
     "476518752": {
       "id": "476518752",
@@ -861,7 +861,7 @@
       "build_fingerprint": "8734cf5a0991bc7fba82c02e7173b52fceedbf0defc14aa5552fbab060c08881",
       "metadata_fingerprint": "3ed9194ce84513407999780c172e3979328c2dea86a9a739d57fec4d31abba68",
       "kind": "build",
-      "retry_at": "2026-12-13T16:10:06.304603+00:00"
+      "retry_at": "2026-12-14T07:51:14.624754+00:00"
     },
     "478031700": {
       "id": "478031700",
@@ -912,58 +912,58 @@
       "build_fingerprint": "31b66d6d9b2f3fe06d351d8f9326e19ef2ea150329a667ed8db82bc3979264df",
       "metadata_fingerprint": "60c6d642110d1b129b7b322f94ca2a2dab66111d977eae2cb3f4aa89ebf5b583",
       "kind": "build",
-      "retry_at": "2026-12-13T16:12:24.669536+00:00"
+      "retry_at": "2026-12-14T07:53:15.753629+00:00"
     },
     "478910242": {
       "id": "478910242",
       "tag": "canary",
-      "name": "Vela 0.5.3366-canary",
-      "sha": "379ae4685496cccbf5dc757bdcfe916378855527",
+      "name": "Vela 0.5.3381-canary",
+      "sha": "bb8b0cc87e3174e6a3c3aee4dd2e4c12ada3cd1a",
       "prerelease": true,
-      "created_at": "2026-12-13T08:11:48Z",
+      "created_at": "2026-12-13T23:37:17Z",
       "published_at": "2026-12-11T22:17:29Z",
-      "updated_at": "2026-12-13T08:34:17Z",
+      "updated_at": "2026-12-13T23:54:11Z",
       "assets": [
         {
-          "id": "RA_kwDOS7JZe840FI8j",
-          "name": "vela-maps-canary-arm64.apk",
-          "size": 69147395,
-          "updatedAt": "2026-12-13T08:34:14Z",
-          "downloadUrl": "https://github.com/PimpinPumpkin/Vela/releases/download/canary/vela-maps-canary-arm64.apk"
-        },
-        {
-          "id": "RA_kwDOS7JZe840FI8k",
-          "name": "vela-maps-canary-x86.apk",
-          "size": 33634553,
-          "updatedAt": "2026-12-13T08:34:13Z",
-          "downloadUrl": "https://github.com/PimpinPumpkin/Vela/releases/download/canary/vela-maps-canary-x86.apk"
-        },
-        {
-          "id": "RA_kwDOS7JZe840FI8l",
+          "id": "RA_kwDOS7JZe840RWcv",
           "name": "vela-maps-canary-armv7.apk",
-          "size": 27837209,
-          "updatedAt": "2026-12-13T08:34:13Z",
+          "size": 27838861,
+          "updatedAt": "2026-12-13T23:54:08Z",
           "downloadUrl": "https://github.com/PimpinPumpkin/Vela/releases/download/canary/vela-maps-canary-armv7.apk"
         },
         {
-          "id": "RA_kwDOS7JZe840FI8m",
+          "id": "RA_kwDOS7JZe840RWcx",
+          "name": "vela-maps-canary-x86_64.apk",
+          "size": 34733657,
+          "updatedAt": "2026-12-13T23:54:08Z",
+          "downloadUrl": "https://github.com/PimpinPumpkin/Vela/releases/download/canary/vela-maps-canary-x86_64.apk"
+        },
+        {
+          "id": "RA_kwDOS7JZe840RWc0",
           "name": "vela-maps-canary-all.apk",
-          "size": 118504725,
-          "updatedAt": "2026-12-13T08:34:16Z",
+          "size": 118506381,
+          "updatedAt": "2026-12-13T23:54:10Z",
           "downloadUrl": "https://github.com/PimpinPumpkin/Vela/releases/download/canary/vela-maps-canary-all.apk"
         },
         {
-          "id": "RA_kwDOS7JZe840FI8q",
-          "name": "vela-maps-canary-x86_64.apk",
-          "size": 34732001,
-          "updatedAt": "2026-12-13T08:34:13Z",
-          "downloadUrl": "https://github.com/PimpinPumpkin/Vela/releases/download/canary/vela-maps-canary-x86_64.apk"
+          "id": "RA_kwDOS7JZe840RWc3",
+          "name": "vela-maps-canary-x86.apk",
+          "size": 33636205,
+          "updatedAt": "2026-12-13T23:54:07Z",
+          "downloadUrl": "https://github.com/PimpinPumpkin/Vela/releases/download/canary/vela-maps-canary-x86.apk"
+        },
+        {
+          "id": "RA_kwDOS7JZe840RWc4",
+          "name": "vela-maps-canary-arm64.apk",
+          "size": 69149051,
+          "updatedAt": "2026-12-13T23:54:08Z",
+          "downloadUrl": "https://github.com/PimpinPumpkin/Vela/releases/download/canary/vela-maps-canary-arm64.apk"
         }
       ],
-      "build_fingerprint": "230a0db9e8472ac508c3d5e5085ee267b22d920d6e8059331c5c2270f9d634c1",
-      "metadata_fingerprint": "6fdb6f05bb9a4e2a902e4cc48416c86637d42f05f3ee2fc4c68da665429bc4c7",
+      "build_fingerprint": "7d335662ced0246da2f36b93e7fbf91e2d3f2495e4a9f37d8b13c474e3fde7b1",
+      "metadata_fingerprint": "bff5aad9a2a19e5ee1b1dea3d106ff7a386b50fa748f1e62996d7ad754abdb10",
       "kind": "build",
-      "retry_at": "2026-12-13T16:13:49.420736+00:00"
+      "retry_at": "2026-12-14T07:57:23.071170+00:00"
     },
     "479386802": {
       "id": "479386802",
@@ -1014,7 +1014,58 @@
       "build_fingerprint": "ea06bc6b6f2bc0817f8bdf9aeac466cfcc4936ce0b6ce02a8d03c60997f50154",
       "metadata_fingerprint": "e7c2f2ce9c18333665fc184b0cfcedd3fc1b3991f2b14af7dbca71a8820da677",
       "kind": "build",
-      "retry_at": "2026-12-13T16:14:54.305779+00:00"
+      "retry_at": "2026-12-14T07:55:48.156451+00:00"
+    },
+    "480311765": {
+      "id": "480311765",
+      "tag": "v0.5.3367",
+      "name": "Vela 0.5.3367 nightly",
+      "sha": "caee373b3f6a0240e15d9406936210d3737d3b37",
+      "prerelease": true,
+      "created_at": "2026-12-13T06:44:57Z",
+      "published_at": "2026-12-13T10:47:18Z",
+      "updated_at": "2026-12-13T10:47:18Z",
+      "assets": [
+        {
+          "id": "RA_kwDOS7JZe840GxQ1",
+          "name": "vela-maps-x86.apk",
+          "size": 33618165,
+          "updatedAt": "2026-12-13T10:47:14Z",
+          "downloadUrl": "https://github.com/PimpinPumpkin/Vela/releases/download/v0.5.3367/vela-maps-x86.apk"
+        },
+        {
+          "id": "RA_kwDOS7JZe840GxQ2",
+          "name": "vela-maps-armv7.apk",
+          "size": 27820821,
+          "updatedAt": "2026-12-13T10:47:13Z",
+          "downloadUrl": "https://github.com/PimpinPumpkin/Vela/releases/download/v0.5.3367/vela-maps-armv7.apk"
+        },
+        {
+          "id": "RA_kwDOS7JZe840GxQ-",
+          "name": "vela-maps-all.apk",
+          "size": 118488337,
+          "updatedAt": "2026-12-13T10:47:17Z",
+          "downloadUrl": "https://github.com/PimpinPumpkin/Vela/releases/download/v0.5.3367/vela-maps-all.apk"
+        },
+        {
+          "id": "RA_kwDOS7JZe840GxRA",
+          "name": "vela-maps-x86_64.apk",
+          "size": 34715617,
+          "updatedAt": "2026-12-13T10:47:14Z",
+          "downloadUrl": "https://github.com/PimpinPumpkin/Vela/releases/download/v0.5.3367/vela-maps-x86_64.apk"
+        },
+        {
+          "id": "RA_kwDOS7JZe840GxRB",
+          "name": "vela-maps-arm64.apk",
+          "size": 69131011,
+          "updatedAt": "2026-12-13T10:47:15Z",
+          "downloadUrl": "https://github.com/PimpinPumpkin/Vela/releases/download/v0.5.3367/vela-maps-arm64.apk"
+        }
+      ],
+      "build_fingerprint": "827c6b9044390971945660a2c8f0bdc867fd2ea06427d8222abc85e4a04fff7e",
+      "metadata_fingerprint": "75943056f750d32f251d4f71cfac235f2216471d602f27ebf6e075ab36ce9a09",
+      "kind": "build",
+      "retry_at": "2026-12-14T08:00:21.830751+00:00"
     }
   }
 }
