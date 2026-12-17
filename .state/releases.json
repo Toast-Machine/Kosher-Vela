@@ -917,53 +917,53 @@
     "478910242": {
       "id": "478910242",
       "tag": "canary",
-      "name": "Vela 0.5.3428-canary",
-      "sha": "1c3cca5a7c8b01f54fd4150ec68ed45248619145",
+      "name": "Vela 0.5.3433-canary",
+      "sha": "c2fc7ec6a59e82996c954fb25615fd940a950d87",
       "prerelease": true,
-      "created_at": "2026-12-16T03:34:05Z",
+      "created_at": "2026-12-17T00:48:57Z",
       "published_at": "2026-12-11T22:17:29Z",
-      "updated_at": "2026-12-16T03:46:31Z",
+      "updated_at": "2026-12-17T00:59:31Z",
       "assets": [
         {
-          "id": "RA_kwDOS7JZe8409ZaH",
+          "id": "RA_kwDOS7JZe841Plkx",
           "name": "vela-maps-canary-arm64.apk",
-          "size": 69193855,
-          "updatedAt": "2026-12-16T03:46:27Z",
+          "size": 69194115,
+          "updatedAt": "2026-12-17T00:59:28Z",
           "downloadUrl": "https://github.com/PimpinPumpkin/Vela/releases/download/canary/vela-maps-canary-arm64.apk"
         },
         {
-          "id": "RA_kwDOS7JZe8409ZaI",
-          "name": "vela-maps-canary-all.apk",
-          "size": 118551185,
-          "updatedAt": "2026-12-16T03:46:29Z",
-          "downloadUrl": "https://github.com/PimpinPumpkin/Vela/releases/download/canary/vela-maps-canary-all.apk"
+          "id": "RA_kwDOS7JZe841Plky",
+          "name": "vela-maps-canary-x86_64.apk",
+          "size": 34778721,
+          "updatedAt": "2026-12-17T00:59:27Z",
+          "downloadUrl": "https://github.com/PimpinPumpkin/Vela/releases/download/canary/vela-maps-canary-x86_64.apk"
         },
         {
-          "id": "RA_kwDOS7JZe8409ZaN",
+          "id": "RA_kwDOS7JZe841Plkz",
           "name": "vela-maps-canary-x86.apk",
-          "size": 33681009,
-          "updatedAt": "2026-12-16T03:46:25Z",
+          "size": 33681269,
+          "updatedAt": "2026-12-17T00:59:27Z",
           "downloadUrl": "https://github.com/PimpinPumpkin/Vela/releases/download/canary/vela-maps-canary-x86.apk"
         },
         {
-          "id": "RA_kwDOS7JZe8409ZaP",
-          "name": "vela-maps-canary-armv7.apk",
-          "size": 27883665,
-          "updatedAt": "2026-12-16T03:46:25Z",
-          "downloadUrl": "https://github.com/PimpinPumpkin/Vela/releases/download/canary/vela-maps-canary-armv7.apk"
+          "id": "RA_kwDOS7JZe841Plk1",
+          "name": "vela-maps-canary-all.apk",
+          "size": 118551441,
+          "updatedAt": "2026-12-17T00:59:29Z",
+          "downloadUrl": "https://github.com/PimpinPumpkin/Vela/releases/download/canary/vela-maps-canary-all.apk"
         },
         {
-          "id": "RA_kwDOS7JZe8409ZaR",
-          "name": "vela-maps-canary-x86_64.apk",
-          "size": 34778461,
-          "updatedAt": "2026-12-16T03:46:25Z",
-          "downloadUrl": "https://github.com/PimpinPumpkin/Vela/releases/download/canary/vela-maps-canary-x86_64.apk"
+          "id": "RA_kwDOS7JZe841Plk4",
+          "name": "vela-maps-canary-armv7.apk",
+          "size": 27883925,
+          "updatedAt": "2026-12-17T00:59:30Z",
+          "downloadUrl": "https://github.com/PimpinPumpkin/Vela/releases/download/canary/vela-maps-canary-armv7.apk"
         }
       ],
-      "build_fingerprint": "892b64f747e6b4e2afd4e9142de44dd1a736756bad901903831672eb8ead4990",
-      "metadata_fingerprint": "749c356333ccf080859c609e98274d3c4a6e803005bb8e472e70649e949c912c",
+      "build_fingerprint": "4aad2f04291cfb89933eeb6e8a56248e0ef2d94ac252ba3b604163061fd6ade2",
+      "metadata_fingerprint": "7c8bb7ea2b4a29c50a4a88395cfcaa6568ffbf177eb841374d19602a2389b6ea",
       "kind": "build",
-      "retry_at": "2026-12-17T05:29:47.778695+00:00"
+      "retry_at": "2026-12-17T09:22:22.473546+00:00"
     },
     "479386802": {
       "id": "479386802",
