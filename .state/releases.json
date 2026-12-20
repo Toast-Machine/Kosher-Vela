@@ -656,264 +656,63 @@
       "source_sha": "f9a5aefef67fa754d203c020dd8b8ee817f3fbc9",
       "build_fingerprint": "87e25a50fa9d281d827bd925f3f68fdf823b501e0593636c903543dc9b5e5be3",
       "metadata_fingerprint": "ecd39942d67433f49943fd979e93f06cac172549cd4c44bb824747a427bf4557"
+    },
+    "476518752": {
+      "tag": "v0.5.3296",
+      "source_sha": "003af1046718c2df3df5a7e9ed2b0a998522e850",
+      "build_fingerprint": "8734cf5a0991bc7fba82c02e7173b52fceedbf0defc14aa5552fbab060c08881",
+      "metadata_fingerprint": "3ed9194ce84513407999780c172e3979328c2dea86a9a739d57fec4d31abba68"
+    },
+    "472148150": {
+      "tag": "v0.5.3222",
+      "source_sha": "92494e8213af453c94059e0c7795d17e2dadb51c",
+      "build_fingerprint": "222763e46d98c767a5b2cf6afb89120008bedcfc315316dc17f849aee4b27dc2",
+      "metadata_fingerprint": "bc5fb1fad441e1af566ee2a6bc0df7e5278f8e5cdbc64ec973289b721cb103cb"
+    },
+    "479386802": {
+      "tag": "v0.5.3347",
+      "source_sha": "e053aaa835c6c30f23ed28f8224eec2dd2eec3ad",
+      "build_fingerprint": "ea06bc6b6f2bc0817f8bdf9aeac466cfcc4936ce0b6ce02a8d03c60997f50154",
+      "metadata_fingerprint": "e7c2f2ce9c18333665fc184b0cfcedd3fc1b3991f2b14af7dbca71a8820da677"
+    },
+    "480311765": {
+      "tag": "v0.5.3367",
+      "source_sha": "caee373b3f6a0240e15d9406936210d3737d3b37",
+      "build_fingerprint": "827c6b9044390971945660a2c8f0bdc867fd2ea06427d8222abc85e4a04fff7e",
+      "metadata_fingerprint": "75943056f750d32f251d4f71cfac235f2216471d602f27ebf6e075ab36ce9a09"
+    },
+    "483066415": {
+      "tag": "v0.5.3424",
+      "source_sha": "2aa50a7f46200e82870e2dbf6222e4f93c38d260",
+      "build_fingerprint": "f6768f4827f0d57833f7ac0733ad43d27b1c8cc1d5e2e9edcfb1ba57ca405391",
+      "metadata_fingerprint": "e6a293ae8af0bd3a7cde9a77de233f8c4848b182c093bcc14c6c3a28748e5ce3"
+    },
+    "475032473": {
+      "tag": "v0.5.3261",
+      "source_sha": "96f9e2e244dfb65fdac259aa5b739151af7bd78e",
+      "build_fingerprint": "54211ff662096657712bfcc59275e3f10cab9c74adbddea58ae553a16fa2ab2d",
+      "metadata_fingerprint": "d6754e3eb4e19d40e3ac0d5d0ffe21ffc9156ec44b965f060ac53ad5514c6b41"
+    },
+    "481482241": {
+      "tag": "v0.5.3412",
+      "source_sha": "cdf64431b40e80d9ba4f217266041202f370c580",
+      "build_fingerprint": "56348f4d4ac16ea714257ae2873679f66155e941e8de5b521ae1fc5fa5ad2bc3",
+      "metadata_fingerprint": "7fd519d31b7124379b37ed07cca4c0c11ed8b0a08966580774154d275d260bf3"
+    },
+    "478031700": {
+      "tag": "v0.5.3328",
+      "source_sha": "fa275a50a6b690d56c49919a9c53de8d0f68f3dd",
+      "build_fingerprint": "31b66d6d9b2f3fe06d351d8f9326e19ef2ea150329a667ed8db82bc3979264df",
+      "metadata_fingerprint": "60c6d642110d1b129b7b322f94ca2a2dab66111d977eae2cb3f4aa89ebf5b583"
+    },
+    "473585598": {
+      "tag": "v0.5.3244",
+      "source_sha": "ae664684d1205ff6a279a4ef3e60c10d3a30277f",
+      "build_fingerprint": "1099330ea65539a0833bff311a90928b3faaaf109129b7fc610db3f93b18b094",
+      "metadata_fingerprint": "adf37e2426eceaf8578e628987ee60010f8d8e73417eea8a1e9767a0fbe5158c"
     }
   },
   "failed": {
-    "472148150": {
-      "id": "472148150",
-      "tag": "v0.5.3222",
-      "name": "Vela 0.5.3222",
-      "sha": "92494e8213af453c94059e0c7795d17e2dadb51c",
-      "prerelease": false,
-      "created_at": "2026-12-07T08:58:40Z",
-      "published_at": "2026-12-07T10:44:23Z",
-      "updated_at": "2026-12-07T16:57:53Z",
-      "assets": [
-        {
-          "id": "RA_kwDOS7JZe84yXwsC",
-          "name": "vela-maps-x86.apk",
-          "size": 33183037,
-          "updatedAt": "2026-12-07T10:44:19Z",
-          "downloadUrl": "https://github.com/PimpinPumpkin/Vela/releases/download/v0.5.3222/vela-maps-x86.apk"
-        },
-        {
-          "id": "RA_kwDOS7JZe84yXwsD",
-          "name": "vela-maps-armv7.apk",
-          "size": 27418461,
-          "updatedAt": "2026-12-07T10:44:19Z",
-          "downloadUrl": "https://github.com/PimpinPumpkin/Vela/releases/download/v0.5.3222/vela-maps-armv7.apk"
-        },
-        {
-          "id": "RA_kwDOS7JZe84yXwsE",
-          "name": "vela-maps-arm64.apk",
-          "size": 68777803,
-          "updatedAt": "2026-12-07T10:44:21Z",
-          "downloadUrl": "https://github.com/PimpinPumpkin/Vela/releases/download/v0.5.3222/vela-maps-arm64.apk"
-        },
-        {
-          "id": "RA_kwDOS7JZe84yXwsF",
-          "name": "vela-maps-all.apk",
-          "size": 118298969,
-          "updatedAt": "2026-12-07T10:44:22Z",
-          "downloadUrl": "https://github.com/PimpinPumpkin/Vela/releases/download/v0.5.3222/vela-maps-all.apk"
-        },
-        {
-          "id": "RA_kwDOS7JZe84yXwsI",
-          "name": "vela-maps-x86_64.apk",
-          "size": 34608169,
-          "updatedAt": "2026-12-07T10:44:19Z",
-          "downloadUrl": "https://github.com/PimpinPumpkin/Vela/releases/download/v0.5.3222/vela-maps-x86_64.apk"
-        }
-      ],
-      "build_fingerprint": "222763e46d98c767a5b2cf6afb89120008bedcfc315316dc17f849aee4b27dc2",
-      "metadata_fingerprint": "bc5fb1fad441e1af566ee2a6bc0df7e5278f8e5cdbc64ec973289b721cb103cb",
-      "kind": "build",
-      "retry_at": "2026-12-20T08:06:26.167299+00:00"
-    },
-    "473585598": {
-      "id": "473585598",
-      "tag": "v0.5.3244",
-      "name": "Vela 0.5.3244 nightly",
-      "sha": "ae664684d1205ff6a279a4ef3e60c10d3a30277f",
-      "prerelease": true,
-      "created_at": "2026-12-08T05:41:13Z",
-      "published_at": "2026-12-08T10:45:39Z",
-      "updated_at": "2026-12-08T10:45:39Z",
-      "assets": [
-        {
-          "id": "RA_kwDOS7JZe84yqevL",
-          "name": "vela-maps-armv7.apk",
-          "size": 27509173,
-          "updatedAt": "2026-12-08T10:45:35Z",
-          "downloadUrl": "https://github.com/PimpinPumpkin/Vela/releases/download/v0.5.3244/vela-maps-armv7.apk"
-        },
-        {
-          "id": "RA_kwDOS7JZe84yqevM",
-          "name": "vela-maps-all.apk",
-          "size": 118389681,
-          "updatedAt": "2026-12-08T10:45:38Z",
-          "downloadUrl": "https://github.com/PimpinPumpkin/Vela/releases/download/v0.5.3244/vela-maps-all.apk"
-        },
-        {
-          "id": "RA_kwDOS7JZe84yqevO",
-          "name": "vela-maps-x86_64.apk",
-          "size": 34698881,
-          "updatedAt": "2026-12-08T10:45:35Z",
-          "downloadUrl": "https://github.com/PimpinPumpkin/Vela/releases/download/v0.5.3244/vela-maps-x86_64.apk"
-        },
-        {
-          "id": "RA_kwDOS7JZe84yqevU",
-          "name": "vela-maps-x86.apk",
-          "size": 33273749,
-          "updatedAt": "2026-12-08T10:45:35Z",
-          "downloadUrl": "https://github.com/PimpinPumpkin/Vela/releases/download/v0.5.3244/vela-maps-x86.apk"
-        },
-        {
-          "id": "RA_kwDOS7JZe84yqevV",
-          "name": "vela-maps-arm64.apk",
-          "size": 68868515,
-          "updatedAt": "2026-12-08T10:45:36Z",
-          "downloadUrl": "https://github.com/PimpinPumpkin/Vela/releases/download/v0.5.3244/vela-maps-arm64.apk"
-        }
-      ],
-      "build_fingerprint": "1099330ea65539a0833bff311a90928b3faaaf109129b7fc610db3f93b18b094",
-      "metadata_fingerprint": "adf37e2426eceaf8578e628987ee60010f8d8e73417eea8a1e9767a0fbe5158c",
-      "kind": "build",
-      "retry_at": "2026-12-20T08:06:10.372994+00:00"
-    },
-    "475032473": {
-      "id": "475032473",
-      "tag": "v0.5.3261",
-      "name": "Vela 0.5.3261 nightly",
-      "sha": "96f9e2e244dfb65fdac259aa5b739151af7bd78e",
-      "prerelease": true,
-      "created_at": "2026-12-09T06:01:24Z",
-      "published_at": "2026-12-09T10:46:29Z",
-      "updated_at": "2026-12-09T10:46:29Z",
-      "assets": [
-        {
-          "id": "RA_kwDOS7JZe84y9SqE",
-          "name": "vela-maps-x86_64.apk",
-          "size": 34726865,
-          "updatedAt": "2026-12-09T10:46:26Z",
-          "downloadUrl": "https://github.com/PimpinPumpkin/Vela/releases/download/v0.5.3261/vela-maps-x86_64.apk"
-        },
-        {
-          "id": "RA_kwDOS7JZe84y9SqF",
-          "name": "vela-maps-armv7.apk",
-          "size": 27537157,
-          "updatedAt": "2026-12-09T10:46:26Z",
-          "downloadUrl": "https://github.com/PimpinPumpkin/Vela/releases/download/v0.5.3261/vela-maps-armv7.apk"
-        },
-        {
-          "id": "RA_kwDOS7JZe84y9SqG",
-          "name": "vela-maps-x86.apk",
-          "size": 33301733,
-          "updatedAt": "2026-12-09T10:46:26Z",
-          "downloadUrl": "https://github.com/PimpinPumpkin/Vela/releases/download/v0.5.3261/vela-maps-x86.apk"
-        },
-        {
-          "id": "RA_kwDOS7JZe84y9SqH",
-          "name": "vela-maps-arm64.apk",
-          "size": 68896499,
-          "updatedAt": "2026-12-09T10:46:27Z",
-          "downloadUrl": "https://github.com/PimpinPumpkin/Vela/releases/download/v0.5.3261/vela-maps-arm64.apk"
-        },
-        {
-          "id": "RA_kwDOS7JZe84y9SqI",
-          "name": "vela-maps-all.apk",
-          "size": 118417669,
-          "updatedAt": "2026-12-09T10:46:28Z",
-          "downloadUrl": "https://github.com/PimpinPumpkin/Vela/releases/download/v0.5.3261/vela-maps-all.apk"
-        }
-      ],
-      "build_fingerprint": "54211ff662096657712bfcc59275e3f10cab9c74adbddea58ae553a16fa2ab2d",
-      "metadata_fingerprint": "d6754e3eb4e19d40e3ac0d5d0ffe21ffc9156ec44b965f060ac53ad5514c6b41",
-      "kind": "build",
-      "retry_at": "2026-12-20T08:08:11.418255+00:00"
-    },
-    "476518752": {
-      "id": "476518752",
-      "tag": "v0.5.3296",
-      "name": "Vela 0.5.3296 nightly",
-      "sha": "003af1046718c2df3df5a7e9ed2b0a998522e850",
-      "prerelease": true,
-      "created_at": "2026-12-10T03:24:47Z",
-      "published_at": "2026-12-10T10:45:28Z",
-      "updated_at": "2026-12-10T10:45:28Z",
-      "assets": [
-        {
-          "id": "RA_kwDOS7JZe84zQTCu",
-          "name": "vela-maps-x86_64.apk",
-          "size": 34827665,
-          "updatedAt": "2026-12-10T10:45:23Z",
-          "downloadUrl": "https://github.com/PimpinPumpkin/Vela/releases/download/v0.5.3296/vela-maps-x86_64.apk"
-        },
-        {
-          "id": "RA_kwDOS7JZe84zQTC1",
-          "name": "vela-maps-x86.apk",
-          "size": 33402533,
-          "updatedAt": "2026-12-10T10:45:23Z",
-          "downloadUrl": "https://github.com/PimpinPumpkin/Vela/releases/download/v0.5.3296/vela-maps-x86.apk"
-        },
-        {
-          "id": "RA_kwDOS7JZe84zQTC4",
-          "name": "vela-maps-arm64.apk",
-          "size": 68997299,
-          "updatedAt": "2026-12-10T10:45:25Z",
-          "downloadUrl": "https://github.com/PimpinPumpkin/Vela/releases/download/v0.5.3296/vela-maps-arm64.apk"
-        },
-        {
-          "id": "RA_kwDOS7JZe84zQTC5",
-          "name": "vela-maps-all.apk",
-          "size": 118518473,
-          "updatedAt": "2026-12-10T10:45:27Z",
-          "downloadUrl": "https://github.com/PimpinPumpkin/Vela/releases/download/v0.5.3296/vela-maps-all.apk"
-        },
-        {
-          "id": "RA_kwDOS7JZe84zQTC7",
-          "name": "vela-maps-armv7.apk",
-          "size": 27637957,
-          "updatedAt": "2026-12-10T10:45:23Z",
-          "downloadUrl": "https://github.com/PimpinPumpkin/Vela/releases/download/v0.5.3296/vela-maps-armv7.apk"
-        }
-      ],
-      "build_fingerprint": "8734cf5a0991bc7fba82c02e7173b52fceedbf0defc14aa5552fbab060c08881",
-      "metadata_fingerprint": "3ed9194ce84513407999780c172e3979328c2dea86a9a739d57fec4d31abba68",
-      "kind": "build",
-      "retry_at": "2026-12-20T08:09:08.754720+00:00"
-    },
-    "478031700": {
-      "id": "478031700",
-      "tag": "v0.5.3328",
-      "name": "Vela 0.5.3328 nightly",
-      "sha": "fa275a50a6b690d56c49919a9c53de8d0f68f3dd",
-      "prerelease": true,
-      "created_at": "2026-12-11T04:25:35Z",
-      "published_at": "2026-12-11T10:46:30Z",
-      "updated_at": "2026-12-11T10:46:30Z",
-      "assets": [
-        {
-          "id": "RA_kwDOS7JZe84zjeIc",
-          "name": "vela-maps-x86.apk",
-          "size": 33527553,
-          "updatedAt": "2026-12-11T10:46:26Z",
-          "downloadUrl": "https://github.com/PimpinPumpkin/Vela/releases/download/v0.5.3328/vela-maps-x86.apk"
-        },
-        {
-          "id": "RA_kwDOS7JZe84zjeId",
-          "name": "vela-maps-armv7.apk",
-          "size": 27730209,
-          "updatedAt": "2026-12-11T10:46:26Z",
-          "downloadUrl": "https://github.com/PimpinPumpkin/Vela/releases/download/v0.5.3328/vela-maps-armv7.apk"
-        },
-        {
-          "id": "RA_kwDOS7JZe84zjeIe",
-          "name": "vela-maps-x86_64.apk",
-          "size": 34625005,
-          "updatedAt": "2026-12-11T10:46:27Z",
-          "downloadUrl": "https://github.com/PimpinPumpkin/Vela/releases/download/v0.5.3328/vela-maps-x86_64.apk"
-        },
-        {
-          "id": "RA_kwDOS7JZe84zjeIf",
-          "name": "vela-maps-arm64.apk",
-          "size": 69040399,
-          "updatedAt": "2026-12-11T10:46:27Z",
-          "downloadUrl": "https://github.com/PimpinPumpkin/Vela/releases/download/v0.5.3328/vela-maps-arm64.apk"
-        },
-        {
-          "id": "RA_kwDOS7JZe84zjeIi",
-          "name": "vela-maps-all.apk",
-          "size": 118397725,
-          "updatedAt": "2026-12-11T10:46:29Z",
-          "downloadUrl": "https://github.com/PimpinPumpkin/Vela/releases/download/v0.5.3328/vela-maps-all.apk"
-        }
-      ],
-      "build_fingerprint": "31b66d6d9b2f3fe06d351d8f9326e19ef2ea150329a667ed8db82bc3979264df",
-      "metadata_fingerprint": "60c6d642110d1b129b7b322f94ca2a2dab66111d977eae2cb3f4aa89ebf5b583",
-      "kind": "build",
-      "retry_at": "2026-12-20T08:11:11.548295+00:00"
-    },
     "478910242": {
       "id": "478910242",
       "tag": "canary",
@@ -963,211 +762,7 @@
       "build_fingerprint": "97540f961bd8f3f59461a03b41395e08cc753519479ab620fd5ad99acad6b0bc",
       "metadata_fingerprint": "e7af230df0bb49d01f241134a67286f9e5179963c6e528b502c4f5ab987e75b5",
       "kind": "build",
-      "retry_at": "2026-12-20T08:09:50.419025+00:00"
-    },
-    "479386802": {
-      "id": "479386802",
-      "tag": "v0.5.3347",
-      "name": "Vela 0.5.3347 nightly",
-      "sha": "e053aaa835c6c30f23ed28f8224eec2dd2eec3ad",
-      "prerelease": true,
-      "created_at": "2026-12-11T22:04:12Z",
-      "published_at": "2026-12-12T10:46:01Z",
-      "updated_at": "2026-12-12T10:46:01Z",
-      "assets": [
-        {
-          "id": "RA_kwDOS7JZe84z1kpP",
-          "name": "vela-maps-x86.apk",
-          "size": 33591617,
-          "updatedAt": "2026-12-12T10:45:57Z",
-          "downloadUrl": "https://github.com/PimpinPumpkin/Vela/releases/download/v0.5.3347/vela-maps-x86.apk"
-        },
-        {
-          "id": "RA_kwDOS7JZe84z1kpS",
-          "name": "vela-maps-armv7.apk",
-          "size": 27794273,
-          "updatedAt": "2026-12-12T10:45:57Z",
-          "downloadUrl": "https://github.com/PimpinPumpkin/Vela/releases/download/v0.5.3347/vela-maps-armv7.apk"
-        },
-        {
-          "id": "RA_kwDOS7JZe84z1kpT",
-          "name": "vela-maps-x86_64.apk",
-          "size": 34689069,
-          "updatedAt": "2026-12-12T10:45:58Z",
-          "downloadUrl": "https://github.com/PimpinPumpkin/Vela/releases/download/v0.5.3347/vela-maps-x86_64.apk"
-        },
-        {
-          "id": "RA_kwDOS7JZe84z1kpX",
-          "name": "vela-maps-all.apk",
-          "size": 118461789,
-          "updatedAt": "2026-12-12T10:46:00Z",
-          "downloadUrl": "https://github.com/PimpinPumpkin/Vela/releases/download/v0.5.3347/vela-maps-all.apk"
-        },
-        {
-          "id": "RA_kwDOS7JZe84z1kpY",
-          "name": "vela-maps-arm64.apk",
-          "size": 69104463,
-          "updatedAt": "2026-12-12T10:45:59Z",
-          "downloadUrl": "https://github.com/PimpinPumpkin/Vela/releases/download/v0.5.3347/vela-maps-arm64.apk"
-        }
-      ],
-      "build_fingerprint": "ea06bc6b6f2bc0817f8bdf9aeac466cfcc4936ce0b6ce02a8d03c60997f50154",
-      "metadata_fingerprint": "e7c2f2ce9c18333665fc184b0cfcedd3fc1b3991f2b14af7dbca71a8820da677",
-      "kind": "build",
-      "retry_at": "2026-12-20T08:12:02.859397+00:00"
-    },
-    "480311765": {
-      "id": "480311765",
-      "tag": "v0.5.3367",
-      "name": "Vela 0.5.3367 nightly",
-      "sha": "caee373b3f6a0240e15d9406936210d3737d3b37",
-      "prerelease": true,
-      "created_at": "2026-12-13T06:44:57Z",
-      "published_at": "2026-12-13T10:47:18Z",
-      "updated_at": "2026-12-13T10:47:18Z",
-      "assets": [
-        {
-          "id": "RA_kwDOS7JZe840GxQ1",
-          "name": "vela-maps-x86.apk",
-          "size": 33618165,
-          "updatedAt": "2026-12-13T10:47:14Z",
-          "downloadUrl": "https://github.com/PimpinPumpkin/Vela/releases/download/v0.5.3367/vela-maps-x86.apk"
-        },
-        {
-          "id": "RA_kwDOS7JZe840GxQ2",
-          "name": "vela-maps-armv7.apk",
-          "size": 27820821,
-          "updatedAt": "2026-12-13T10:47:13Z",
-          "downloadUrl": "https://github.com/PimpinPumpkin/Vela/releases/download/v0.5.3367/vela-maps-armv7.apk"
-        },
-        {
-          "id": "RA_kwDOS7JZe840GxQ-",
-          "name": "vela-maps-all.apk",
-          "size": 118488337,
-          "updatedAt": "2026-12-13T10:47:17Z",
-          "downloadUrl": "https://github.com/PimpinPumpkin/Vela/releases/download/v0.5.3367/vela-maps-all.apk"
-        },
-        {
-          "id": "RA_kwDOS7JZe840GxRA",
-          "name": "vela-maps-x86_64.apk",
-          "size": 34715617,
-          "updatedAt": "2026-12-13T10:47:14Z",
-          "downloadUrl": "https://github.com/PimpinPumpkin/Vela/releases/download/v0.5.3367/vela-maps-x86_64.apk"
-        },
-        {
-          "id": "RA_kwDOS7JZe840GxRB",
-          "name": "vela-maps-arm64.apk",
-          "size": 69131011,
-          "updatedAt": "2026-12-13T10:47:15Z",
-          "downloadUrl": "https://github.com/PimpinPumpkin/Vela/releases/download/v0.5.3367/vela-maps-arm64.apk"
-        }
-      ],
-      "build_fingerprint": "827c6b9044390971945660a2c8f0bdc867fd2ea06427d8222abc85e4a04fff7e",
-      "metadata_fingerprint": "75943056f750d32f251d4f71cfac235f2216471d602f27ebf6e075ab36ce9a09",
-      "kind": "build",
-      "retry_at": "2026-12-20T08:13:21.323859+00:00"
-    },
-    "481482241": {
-      "id": "481482241",
-      "tag": "v0.5.3412",
-      "name": "Vela 0.5.3412",
-      "sha": "cdf64431b40e80d9ba4f217266041202f370c580",
-      "prerelease": false,
-      "created_at": "2026-12-14T06:52:31Z",
-      "published_at": "2026-12-14T10:46:14Z",
-      "updated_at": "2026-12-14T16:02:55Z",
-      "assets": [
-        {
-          "id": "RA_kwDOS7JZe840ZxUL",
-          "name": "vela-maps-all.apk",
-          "size": 118511233,
-          "updatedAt": "2026-12-14T10:46:13Z",
-          "downloadUrl": "https://github.com/PimpinPumpkin/Vela/releases/download/v0.5.3412/vela-maps-all.apk"
-        },
-        {
-          "id": "RA_kwDOS7JZe840ZxUM",
-          "name": "vela-maps-arm64.apk",
-          "size": 69153903,
-          "updatedAt": "2026-12-14T10:46:12Z",
-          "downloadUrl": "https://github.com/PimpinPumpkin/Vela/releases/download/v0.5.3412/vela-maps-arm64.apk"
-        },
-        {
-          "id": "RA_kwDOS7JZe840ZxUU",
-          "name": "vela-maps-x86_64.apk",
-          "size": 34738513,
-          "updatedAt": "2026-12-14T10:46:11Z",
-          "downloadUrl": "https://github.com/PimpinPumpkin/Vela/releases/download/v0.5.3412/vela-maps-x86_64.apk"
-        },
-        {
-          "id": "RA_kwDOS7JZe840ZxUX",
-          "name": "vela-maps-x86.apk",
-          "size": 33641057,
-          "updatedAt": "2026-12-14T10:46:10Z",
-          "downloadUrl": "https://github.com/PimpinPumpkin/Vela/releases/download/v0.5.3412/vela-maps-x86.apk"
-        },
-        {
-          "id": "RA_kwDOS7JZe840ZxUa",
-          "name": "vela-maps-armv7.apk",
-          "size": 27843713,
-          "updatedAt": "2026-12-14T10:46:10Z",
-          "downloadUrl": "https://github.com/PimpinPumpkin/Vela/releases/download/v0.5.3412/vela-maps-armv7.apk"
-        }
-      ],
-      "build_fingerprint": "56348f4d4ac16ea714257ae2873679f66155e941e8de5b521ae1fc5fa5ad2bc3",
-      "metadata_fingerprint": "7fd519d31b7124379b37ed07cca4c0c11ed8b0a08966580774154d275d260bf3",
-      "kind": "build",
-      "retry_at": "2026-12-20T08:14:56.726714+00:00"
-    },
-    "483066415": {
-      "id": "483066415",
-      "tag": "v0.5.3424",
-      "name": "Vela 0.5.3424 nightly",
-      "sha": "2aa50a7f46200e82870e2dbf6222e4f93c38d260",
-      "prerelease": true,
-      "created_at": "2026-12-14T18:37:58Z",
-      "published_at": "2026-12-15T10:48:30Z",
-      "updated_at": "2026-12-15T10:48:30Z",
-      "assets": [
-        {
-          "id": "RA_kwDOS7JZe840uonq",
-          "name": "vela-maps-arm64.apk",
-          "size": 69159083,
-          "updatedAt": "2026-12-15T10:48:28Z",
-          "downloadUrl": "https://github.com/PimpinPumpkin/Vela/releases/download/v0.5.3424/vela-maps-arm64.apk"
-        },
-        {
-          "id": "RA_kwDOS7JZe840uonr",
-          "name": "vela-maps-all.apk",
-          "size": 118516409,
-          "updatedAt": "2026-12-15T10:48:29Z",
-          "downloadUrl": "https://github.com/PimpinPumpkin/Vela/releases/download/v0.5.3424/vela-maps-all.apk"
-        },
-        {
-          "id": "RA_kwDOS7JZe840uonu",
-          "name": "vela-maps-armv7.apk",
-          "size": 27848893,
-          "updatedAt": "2026-12-15T10:48:27Z",
-          "downloadUrl": "https://github.com/PimpinPumpkin/Vela/releases/download/v0.5.3424/vela-maps-armv7.apk"
-        },
-        {
-          "id": "RA_kwDOS7JZe840uonv",
-          "name": "vela-maps-x86.apk",
-          "size": 33646237,
-          "updatedAt": "2026-12-15T10:48:27Z",
-          "downloadUrl": "https://github.com/PimpinPumpkin/Vela/releases/download/v0.5.3424/vela-maps-x86.apk"
-        },
-        {
-          "id": "RA_kwDOS7JZe840uony",
-          "name": "vela-maps-x86_64.apk",
-          "size": 34743689,
-          "updatedAt": "2026-12-15T10:48:27Z",
-          "downloadUrl": "https://github.com/PimpinPumpkin/Vela/releases/download/v0.5.3424/vela-maps-x86_64.apk"
-        }
-      ],
-      "build_fingerprint": "f6768f4827f0d57833f7ac0733ad43d27b1c8cc1d5e2e9edcfb1ba57ca405391",
-      "metadata_fingerprint": "e6a293ae8af0bd3a7cde9a77de233f8c4848b182c093bcc14c6c3a28748e5ce3",
-      "kind": "build",
-      "retry_at": "2026-12-20T08:15:37.253145+00:00"
+      "retry_at": "2026-12-20T20:12:21.986362+00:00"
     }
   }
 }
