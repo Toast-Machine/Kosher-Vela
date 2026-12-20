@@ -31,5 +31,10 @@ jobs:
           path: .private/kotlin-parser
           key: kotlin-parser-${{ hashFiles('integration/yapchik/parser-lock.json', 'integration/yapchik/tools/KotlinSyntax.java') }}
       - run: python3 -m unittest discover -s tests -v
+      - name: Cache Kotlin test dependencies
+        uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9
+        with:
+          path: .private/kotlin-tests
+          key: kotlin-tests-${{ hashFiles('scripts/test_yapchik_runtime.py') }}
       - run: python3 scripts/test_yapchik_runtime.py
       - run: python3 -m compileall -q scripts tests

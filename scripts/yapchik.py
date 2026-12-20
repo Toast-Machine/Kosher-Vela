@@ -11,7 +11,10 @@ from kotlin_source import INTEGRATION, contains, parse, rewrite, text
 
 
 PIN = "bf5021c648ae6adff60644a7cf2633c938d70ead"
-RUNTIME = "app.vela.yapchik."
+# Emitted calls use imported simple names: a fully qualified app.vela.yapchik.X breaks inside any
+# upstream scope with a local named `app` (e.g. `forEachIndexed { i, app -> }`), which shadows the package root.
+RUNTIME_PACKAGE = "app.vela.yapchik"
+RUNTIME_NAMES = ("YapchikAction", "YapchikHost", "YapchikIcon", "YapchikItem", "YapchikScope", "YapchikText")
 BUTTONS = {
     "Button", "TextButton", "OutlinedButton", "ElevatedButton", "FilledTonalButton", "IconButton",
     "FilledIconButton", "FilledTonalIconButton", "OutlinedIconButton", "FloatingActionButton",
@@ -200,7 +203,7 @@ def edits_for_file(file, composables=None):
         source_id += ":" + str(call["line"]) + ":" + str(call["span"][0])
         variable = "yapchikAction" + str((owner if shared_search else call)["span"][0])
         search = call in searches
-        before = RUNTIME + f'YapchikAction({json.dumps(source_id)}, null'
+        before = f'YapchikAction({json.dumps(source_id)}, null'
         if search:
             before += ", search = true"
         if name in {"Checkbox", "Switch", "RadioButton"}:
@@ -280,7 +283,7 @@ def edits_for_file(file, composables=None):
                 continue
             source_id = file["package"] + "." + path.stem + ":parking:" + str(control["span"][0])
             variable = "yapchikAction" + str(control["span"][0])
-            wrap(control["full"], RUNTIME + f'YapchikAction({json.dumps(source_id)}, onOk) {{ {variable} -> ', " }")
+            wrap(control["full"], f'YapchikAction({json.dumps(source_id)}, onOk) {{ {variable} -> ', " }")
             wrap(modifier, "(", f").then({variable}.modifier)")
             actions.append((control, control))
             record("discovered", control, "Parking keyboard/tap activation adapter")
@@ -301,10 +304,10 @@ def edits_for_file(file, composables=None):
                     if description is None:
                         record("unsupported", call, "Icon accessibility value could not be resolved")
                         continue
-                    wrap(call["full"], RUNTIME + f"YapchikIcon({text(source, value)}, {text(source, description)}) {{ {variable}, yapchikDescription -> ", " }")
+                    wrap(call["full"], f"YapchikIcon({text(source, value)}, {text(source, description)}) {{ {variable}, yapchikDescription -> ", " }")
                     edits.append((*description, "yapchikDescription"))
                 else:
-                    wrap(call["full"], RUNTIME + f"YapchikText({text(source, value)}) {{ {variable} -> ", " }")
+                    wrap(call["full"], f"YapchikText({text(source, value)}) {{ {variable} -> ", " }")
                 edits.append((*value, variable))
         if name in WINDOWS and symbol and symbol.startswith("androidx.compose."):
             slots = {"content", "confirmButton", "dismissButton", "title", "text", "icon"}
@@ -313,7 +316,7 @@ def edits_for_file(file, composables=None):
                 record("unsupported", call, "Native window content requires an ownership adapter")
             for callback in content_callbacks:
                 if callback["body"]:
-                    wrap(callback["body"], RUNTIME + "YapchikScope(blocking = true, suppress = true) { ", " }")
+                    wrap(callback["body"], "YapchikScope(blocking = true, suppress = true) { ", " }")
                     record("excluded", call, "Blocking native window suppresses underlying softkeys")
         repeat_callbacks = call["lambdas"] + [entry["lambda"] for entry in call.get("named_lambdas", []) if entry["name"] in {"itemContent", "action"}]
         if name in REPEATS and repeat_callbacks:
@@ -330,14 +333,14 @@ def edits_for_file(file, composables=None):
             top_level = [child for child in children if not any(other != child and contains(other["full"], child["full"]) for other in children)]
             for child in top_level:
                 site = json.dumps(file["package"] + "." + path.stem + ":repeat:" + str(call["span"][0]))
-                edits.append((child["full"][0], child["full"][0], RUNTIME + f"YapchikItem({site}, {parameter}) {{ "))
+                edits.append((child["full"][0], child["full"][0], f"YapchikItem({site}, {parameter}) {{ "))
                 edits.append((child["full"][1], child["full"][1], " }"))
         if symbol in composables and name[:1].isupper() and name not in {"YapchikHost", "YapchikPreferences"}:
             site = json.dumps(file["package"] + "." + path.stem + ":component:" + str(call["span"][0]))
-            edits.append((call["full"][0], call["full"][0], RUNTIME + f"YapchikItem({site}, Unit) {{ "))
+            edits.append((call["full"][0], call["full"][0], f"YapchikItem({site}, Unit) {{ "))
             edits.append((call["full"][1], call["full"][1], " }"))
         if symbol in composables and name in {"FullScreenReviewsContent", "PhotoGalleryContent", "StreetViewScreen"}:
-            edits.append((call["full"][0], call["full"][0], RUNTIME + "YapchikScope(blocking = true) { "))
+            edits.append((call["full"][0], call["full"][0], "YapchikScope(blocking = true) { "))
             edits.append((call["full"][1], call["full"][1], " }"))
 
     for loop in file.get("loops", []):
@@ -353,21 +356,21 @@ def edits_for_file(file, composables=None):
                 record("unsupported", child, "Repeated control has no usable loop identity")
                 continue
             site = json.dumps(file["package"] + "." + path.stem + ":loop:" + str(loop["span"][0]))
-            wrap(child["full"], RUNTIME + f'YapchikItem({site}, {loop["parameter"]}) {{ ', " }")
+            wrap(child["full"], f'YapchikItem({site}, {loop["parameter"]}) {{ ', " }")
 
     if path.name == "MainActivity.kt":
         roots = [call for call in calls if call["callee"] == "VelaRoot"]
         if len(roots) != 1:
             report["unsupported"].append({"file": path.name, "reason": "Main activity root changed"})
         else:
-            wrap(roots[0]["full"], RUNTIME + "YapchikHost { ", " }")
+            wrap(roots[0]["full"], "YapchikHost { ", " }")
     if path.name == "VelaRoot.kt":
         for call in calls:
             if call["callee"] == "MapScreen":
                 if "val showSettings" not in source.decode("utf-8"):
                     record("unsupported", call, "Persistent map ownership adapter changed")
                 else:
-                    wrap(call["full"], RUNTIME + "YapchikScope(active = !showSettings) { ", " }")
+                    wrap(call["full"], "YapchikScope(active = !showSettings) { ", " }")
     if path.name == "SettingsHub.kt":
         appearance = [call for call in calls if call["callee"] == "HubRow"
                       and "R.string.settings_appearance" in text(source, argument(call, "title"))]
@@ -402,6 +405,19 @@ def edits_for_file(file, composables=None):
         else:
             point = source.index(anchor.encode())
             insert([point, point], "SettingsSection.YAPCHIK -> YapchikSettingsScreen(onBack = toHub)\n")
+    used = sorted(name for name in RUNTIME_NAMES if any(re.match(name + r"\b", edit[2]) for edit in edits))
+    if used:
+        clashes = [entry["name"] for entry in file["imports"] if not entry["star"]
+                   and (entry["alias"] or entry["name"].rsplit(".", 1)[-1]) in used
+                   and entry["name"].rsplit(".", 1)[0] != RUNTIME_PACKAGE]
+        package = list(re.finditer(rb"(?m)^package[ \t]+[\w.`]+[ \t;]*$", source))
+        if clashes or file["package"] == RUNTIME_PACKAGE:
+            report["unsupported"].append({"file": path.name, "reason": "Yapchik runtime names clash with existing imports"})
+        elif len(package) != 1:
+            report["unsupported"].append({"file": path.name, "reason": "Package directive not found for Yapchik imports"})
+        else:
+            point = package[0].end()
+            insert([point, point], "".join(f"\nimport {RUNTIME_PACKAGE}.{name}" for name in used))
     return rewrite(source, edits), report
 
 

@@ -60,6 +60,11 @@ jobs:
           key: kotlin-parser-${{ hashFiles('integration/yapchik/parser-lock.json', 'integration/yapchik/tools/KotlinSyntax.java') }}
       - name: Test release tracking
         run: python3 -m unittest discover -s tests -v
+      - name: Cache Kotlin test dependencies
+        uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9
+        with:
+          path: .private/kotlin-tests
+          key: kotlin-tests-${{ hashFiles('scripts/test_yapchik_runtime.py') }}
       - name: Test Yapchik action lifecycle and dispatch
         run: python3 scripts/test_yapchik_runtime.py
       - name: Find all unprocessed app releases

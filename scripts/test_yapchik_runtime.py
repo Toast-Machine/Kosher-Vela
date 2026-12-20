@@ -2,10 +2,9 @@ import hashlib
 import os
 import subprocess
 import tempfile
-import urllib.request
 from pathlib import Path
 
-from kotlin_source import INTEGRATION, parse, parser_classpath
+from kotlin_source import INTEGRATION, download, parse, parser_classpath
 from yapchik import edits_for_file
 
 
@@ -23,11 +22,14 @@ def main():
     for artifact, digest in ARTIFACTS.items():
         target = cache / Path(artifact).name
         if not target.exists():
-            with urllib.request.urlopen("https://repo.maven.apache.org/maven2/" + artifact, timeout=120) as response:
-                data = response.read()
-            if hashlib.sha256(data).hexdigest() != digest:
-                raise RuntimeError("Test dependency digest mismatch: " + artifact)
-            target.write_bytes(data)
+            partial = target.with_suffix(".part")
+            try:
+                download("https://repo.maven.apache.org/maven2/" + artifact, partial)
+                if hashlib.sha256(partial.read_bytes()).hexdigest() != digest:
+                    raise RuntimeError("Test dependency digest mismatch: " + artifact)
+                partial.replace(target)
+            finally:
+                partial.unlink(missing_ok=True)
         if hashlib.sha256(target.read_bytes()).hexdigest() != digest:
             raise RuntimeError("Test dependency digest mismatch: " + artifact)
         dependencies.append(str(target.resolve()))

@@ -48,3 +48,11 @@ fun RepeatedRows(values: List<String>) {
         remembered.retarget()
     }
 }
+
+// Upstream AndroidAutoSettings: a lambda parameter named `app` shadows the `app.vela` package root.
+@Composable
+fun ShadowedPackageRoot(apps: List<DpadFocusKeeper>) {
+    apps.forEachIndexed { i, app ->
+        KeeperRow(app)
+    }
+}

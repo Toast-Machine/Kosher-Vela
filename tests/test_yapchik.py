@@ -311,6 +311,12 @@ import androidx.compose.runtime.Composable
         self.assertIn(' { KeeperRow(remembered)', source)
         self.assertIn(' { ExplicitUnitRow(explicit)', source)
 
+    def test_runtime_calls_survive_a_local_named_app(self):
+        source, report = self.transformed("value_composables")
+        self.assertIn('{ i, app ->\n        YapchikItem(', source)
+        self.assertNotIn('app.vela.yapchik.Yapchik', source.split('\n\n', 1)[1])
+        self.assertTrue(source.startswith('package fixture\nimport app.vela.yapchik.YapchikItem\n'))
+
     def test_ui_scope_candidates_require_a_unit_return_type(self):
         candidates = ui_composables([self.syntax["value_composables"]])
         self.assertIn('fixture.KeeperRow', candidates)
@@ -370,7 +376,7 @@ import androidx.compose.ui.Modifier
         source, report = self.transformed("loop")
         self.assertIn('YapchikItem("fixture.loop:loop:', source)
         self.assertIn(', value) { ', source)
-        self.assertLess(source.index('continue'), source.index('YapchikItem'))
+        self.assertLess(source.index('continue'), source.index('YapchikItem('))
         self.assertEqual(1, len(report["instrumented"]))
 
     def test_text_button_uses_live_original_handler_once(self):
@@ -495,7 +501,7 @@ private fun Modifier.copyOnLongPress(text: String, copied: Int, onClick: (() -> 
         source, report = self.transformed("repeated")
         self.assertIn('key = { it.id }', source)
         self.assertIn(', item) {', source)
-        self.assertLess(source.index('YapchikItem'), source.index('YapchikAction'))
+        self.assertLess(source.index('YapchikItem('), source.index('YapchikAction('))
 
     def test_import_aliases_and_non_bmp_offsets(self):
         source, report = self.transformed("alias")
